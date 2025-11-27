@@ -1,0 +1,17 @@
+{
+  "name": "kanban-board-vercel",
+  "version": "1.0.0",
+  "description": "Kanban board with Vercel serverless API",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "cd frontend && npm install && npm run build"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
